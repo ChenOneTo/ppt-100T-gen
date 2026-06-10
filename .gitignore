@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 临时/中间文件
+_*.json
+_*.pptx
+*_test.*
+struct.json
+spec.json
+
+# 系统
+.DS_Store
+Thumbs.db
